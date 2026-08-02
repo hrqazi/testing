@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated app output — recreated on every run
+counting_data.csv
+vehicle_plates.csv
+uploads/
+runs/
+
+# Large / junk files — not meant for version control
+Computer vision 2nd class.ipynb (1)
+__MACOSX/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+scratch/
+
